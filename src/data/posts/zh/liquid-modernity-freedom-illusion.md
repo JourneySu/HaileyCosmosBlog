@@ -1,7 +1,7 @@
 ---
 title: "你真的自由嗎？真正的自由，只在人民與社會合作時才存在"
 description: "讀鮑曼《液態現代性》，看見現代人的不自由"
-pubDate: 2026-11-27
+pubDate: 2026-12-11
 author: zh/mara-lindqvist
 topic: zh/reading
 cover: ../../../assets/covers/liquid-modernity-freedom-illusion.webp
